@@ -18,9 +18,7 @@ Dans le cadre du village des stands, Inria Learning Lab a animé des ateliers Ph
 
 <img alt="isaga" src="../../../ImagesBlog/tablejeuBascules.jpg"style="width: 60%; height: auto;"/>
 
-Ces sessions ont été ponctuées d’échanges intéressants et de nombreuses questions sur les enjeux abordés en cours de partie. Le jeu a été très apprécié et les échanges ont également porté sur sa conception et ses objectifs pédagogiques.
-
-Le jeu a reçu un accueil très positif et suscité de nombreuses réactions et questions, notamment sur sa conception et son développement. Ces discussions ont également permis de partager les intentions pédagogiques du projet et d'échanger sur les enjeux abordés à travers le jeu.
+Ces sessions ont été ponctuées d’échanges intéressants et de nombreuses questions sur les enjeux abordés en cours de partie. Le jeu a été très apprécié et les échanges ont également porté sur sa conception et ses objectifs pédagogiques. Ces discussions ont également permis de partager les intentions pédagogiques du projet et d'échanger sur les enjeux abordés à travers le jeu.
 
 Nous remercions chaleureusement l'Université de Bordeaux, la Bibliothèque universitaire Arts et Métiers, tous les organisatrices et organisateurs du Festival Bascule(s) ainsi que Camille Tichane, Julia Batista et les étudiantes et étudiants ambassadeurs des transitions pour leur accueil et le bon déroulement de cette journée.
 
