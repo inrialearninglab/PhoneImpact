@@ -7,9 +7,9 @@ description: "L’équipe d’Inria Learning Lab revient de L’Aquila, en Itali
 
 Présélectionné dans la catégorie académique du concours international de jeux sérieux, PhoneImpact a eu l’opportunité de faire partie des finalistes et d’être présenté lors de l’exposition dédiée aux jeux.
 
-<img alt="isaga" src="../../../ImagesBlog/GALA-competition.jpeg"style="width: 60%; height: auto;"/>
-
 <!-- more -->
+
+<img alt="isaga" src="../../../ImagesBlog/GALA-competition.jpeg"style="width: 60%; height: auto;"/>
 
 Une belle reconnaissance pour le travail collectif mené autour de ce projet, même si le trophée n’était pas au rendez-vous... !
 
