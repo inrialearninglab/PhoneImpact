@@ -6,3 +6,5 @@ _output/europrint/*.pdf
 .idea
 /_output
 /.obsidian
+
+site/
